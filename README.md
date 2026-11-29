@@ -814,8 +814,8 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE2|zyuzin_nikita|0.0386|7|
 |3823B1PE3|borunov_vladislav|0.0387|11|
 |3823B1PE1|ivanova_polina|0.0399|7|
-|3823B1PE4|krasavin_artem|0.0408|19|
 |3823B1PE2|kolotukhin_alexander|0.0408|10|
+|3823B1PE4|krasavin_artem|0.0408|19|
 |3823B1PE4|zaharov_gleb|0.0412|2|
 |3823B1PE4|terekhov_dmitriy|0.0412|8|
 |3823B1PE4|peryashkin_vasily|0.0413|3|
@@ -907,6 +907,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE3|pankov_andrey|0.2548|15|
 |3823B1PE3|samoylenko_ilya|0.2563|12|
 |3823B1PE4|terekhov_dmitriy|0.2563|7|
+|3823B1PE4|krasavin_artem|0.2588|20|
 |3823B1PE1|zhurin_ivan|0.2596|14|
 |3823B1PE4|imanov_sabutay|0.2616|13|
 |3823B1FI2|chyokotov_alexey|0.2635|4|
@@ -1199,26 +1200,26 @@ Passed: 16
 ## 3823B1PE4
 |Group|Name|Passed|Score|
 |-----|----|------|-----|
-|3823B1PE4|baranov_andrey|**8/8**|**346**|
+|3823B1PE4|baranov_andrey|**8/8**|**345**|
 |3823B1PE4|dilshodov_adkham|**8/8**|**494**|
-|3823B1PE4|imanov_sabutay|**8/8**|**348**|
+|3823B1PE4|imanov_sabutay|**8/8**|**347**|
 |3823B1PE4|kamaletdinov_ramzan|**8/8**|**317**|
 |3823B1PE4|karpich_ivan|**8/8**|**439**|
-|3823B1PE4|kaur_alexander|5/8|165|
-|3823B1PE4|krasavin_artem|5/8|192|
-|3823B1PE4|muhammadkhon_isram|**8/8**|**379**|
+|3823B1PE4|kaur_alexander|5/8|164|
+|3823B1PE4|krasavin_artem|6/8|227|
+|3823B1PE4|muhammadkhon_isram|**8/8**|**378**|
 |3823B1PE4|nazyrov_anvar|**8/8**|**295**|
 |3823B1PE4|peryashkin_vasily|**8/8**|**453**|
 |3823B1PE4|remizov_kirill|**8/8**|**449**|
 |3823B1PE4|romanov_michail|**8/8**|**395**|
 |3823B1PE4|safronov_maksim|**8/8**|**365**|
-|3823B1PE4|sinev_timur|**8/8**|**312**|
+|3823B1PE4|sinev_timur|**8/8**|**311**|
 |3823B1PE4|terekhov_dmitriy|**8/8**|**374**|
-|3823B1PE4|trofimov_nikita|7/8|279|
-|3823B1PE4|tsarkov_klim|**8/8**|**374**|
-|3823B1PE4|urin_oleg|**8/8**|**350**|
+|3823B1PE4|trofimov_nikita|7/8|278|
+|3823B1PE4|tsarkov_klim|**8/8**|**373**|
+|3823B1PE4|urin_oleg|**8/8**|**349**|
 |3823B1PE4|vdovin_artem|**8/8**|**317**|
-|3823B1PE4|zaharov_gleb|6/8|309|
+|3823B1PE4|zaharov_gleb|6/8|308|
 
 Passed: 16
 
