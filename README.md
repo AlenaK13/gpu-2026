@@ -1074,6 +1074,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE3|shemetov_daniil|0.2483|13|
 |3823B1PE4|krasavin_artem|0.2485|17|
 |3823B1PE1|ivanova_polina|0.2485|7|
+|3823B1PE4|trofimov_nikita|0.2487|18|
 |3823B1PE4|nazyrov_anvar|0.2491|16|
 |3823B1PE2|alekseev_artemi|0.2494|16|
 |3823B1PE1|redkina_alina|0.2500|1|
@@ -1103,7 +1104,6 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE2|zorin_danila_artemovich|0.4599|3|
 |3823B1PE4|sinev_timur|0.4601|7|
 |3823B1PE2|shakirova_esenia|0.4606|17|
-|3823B1PE4|trofimov_nikita|TEST FAILED|-|
 |3823B1PE4|kaur_alexander|TEST FAILED|-|
 |3823B1FI2|chyokotov_alexey|TEST FAILED|-|
 |3823B1FI2|ashihmin_daniil|TEST FAILED|-|
@@ -1213,30 +1213,30 @@ Passed: 16
 ## 3823B1PE4
 |Group|Name|Passed|Score|
 |-----|----|------|-----|
-|3823B1PE4|baranov_andrey|**8/8**|**343**|
+|3823B1PE4|baranov_andrey|**8/8**|**342**|
 |3823B1PE4|dilshodov_adkham|**8/8**|**494**|
 |3823B1PE4|imanov_sabutay|**8/8**|**346**|
-|3823B1PE4|kamaletdinov_ramzan|**8/8**|**315**|
+|3823B1PE4|kamaletdinov_ramzan|**8/8**|**314**|
 |3823B1PE4|karpich_ivan|**8/8**|**439**|
 |3823B1PE4|kaur_alexander|5/8|163|
 |3823B1PE4|krasavin_artem|**8/8**|**306**|
 |3823B1PE4|muhammadkhon_isram|**8/8**|**378**|
-|3823B1PE4|nazyrov_anvar|**8/8**|**293**|
+|3823B1PE4|nazyrov_anvar|**8/8**|**292**|
 |3823B1PE4|peryashkin_vasily|**8/8**|**453**|
 |3823B1PE4|remizov_kirill|**8/8**|**449**|
-|3823B1PE4|romanov_michail|**8/8**|**393**|
+|3823B1PE4|romanov_michail|**8/8**|**392**|
 |3823B1PE4|safronov_maksim|**8/8**|**365**|
-|3823B1PE4|sinev_timur|**8/8**|**309**|
-|3823B1PE4|terekhov_dmitriy|**8/8**|**372**|
-|3823B1PE4|trofimov_nikita|7/8|277|
-|3823B1PE4|tsarkov_klim|**8/8**|**371**|
+|3823B1PE4|sinev_timur|**8/8**|**308**|
+|3823B1PE4|terekhov_dmitriy|**8/8**|**371**|
+|3823B1PE4|trofimov_nikita|**8/8**|**314**|
+|3823B1PE4|tsarkov_klim|**8/8**|**370**|
 |3823B1PE4|urin_oleg|**8/8**|**348**|
 |3823B1PE4|vdovin_artem|**8/8**|**316**|
 |3823B1PE4|zaharov_gleb|6/8|308|
 
-Passed: 17
+Passed: 18
 
-**Total Passed: 71**
+**Total Passed: 72**
 
 ---
 *Maximum Score: 512 (64 per task)*
