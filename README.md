@@ -597,6 +597,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE3|balchunayte_zlata|0.2797|8|
 |3823B1PE4|trofimov_nikita|0.2801|10|
 |3823B1PE2|romanov_rodion|0.2900|14|
+|3823B1FI1|shvetsova_kseniya|0.3059|5|
 |3823B1PE1|zhurin_ivan|0.3955|6|
 
 ## 3_naive_gemm_cuda (4096 elements)
@@ -1113,7 +1114,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1FI1|dorofeev_ivan|**8/8**|**503**|
 |3823B1FI1|kosolapov_vitaliy|5/8|292|
 |3823B1FI1|krykov_egor|**8/8**|**483**|
-|3823B1FI1|shvetsova_kseniya|1/8|59|
+|3823B1FI1|shvetsova_kseniya|2/8|115|
 |3823B1FI1|zenin_anton|**8/8**|**497**|
 
 Passed: 3
