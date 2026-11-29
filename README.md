@@ -1076,6 +1076,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE4|trofimov_nikita|TEST FAILED|-|
 |3823B1PE4|kaur_alexander|TEST FAILED|-|
 |3823B1FI2|chyokotov_alexey|TEST FAILED|-|
+|3823B1FI2|ashihmin_daniil|TEST FAILED|-|
 |3823B1PE1|nalitov_denis|TEST FAILED|-|
 
 # Tasks Done
