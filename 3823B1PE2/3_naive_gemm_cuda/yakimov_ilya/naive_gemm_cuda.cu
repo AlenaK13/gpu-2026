@@ -16,11 +16,6 @@
         }                                                                     \
     } while (0)
 
-// Naive GEMM: one thread computes one element of C.
-// threadIdx.x runs along the columns, so within a warp
-//   - B[k * n + j] is read by 32 consecutive addresses (coalesced),
-//   - A[i * n + k] is the same address for the whole warp (broadcast).
-// Stores to C are coalesced as well.
 __global__ void NaiveGemmKernel(const float* __restrict__ a,
                                 const float* __restrict__ b,
                                 float* __restrict__ c, int n) {
@@ -41,10 +36,9 @@ __global__ void NaiveGemmKernel(const float* __restrict__ a,
 
 namespace {
 
-// Device memory is allocated once and reused (grow-only) between calls.
 struct DeviceCache {
     float* ptr = nullptr;
-    size_t capacity = 0;  // in floats
+    size_t capacity = 0;
 };
 
 DeviceCache& Cache() {
@@ -79,7 +73,6 @@ std::vector<float> NaiveGemmCUDA(const std::vector<float>& a,
     NaiveGemmKernel<<<grid, block>>>(d_a, d_b, d_c, n);
     CUDA_CHECK(cudaGetLastError());
 
-    // Host result allocation overlaps with the kernel execution.
     std::vector<float> c(count);
 
     CUDA_CHECK(cudaMemcpy(c.data(), d_c, bytes, cudaMemcpyDeviceToHost));
