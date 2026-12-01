@@ -21,11 +21,6 @@
 
 #define FULL_MASK 0xffffffffu
 
-// ---------------------------------------------------------------------------
-// Block-wide reductions (blockDim.x must be a multiple of 32, at most 1024).
-// Warp shuffles first, then one value per warp goes through shared memory.
-// Every thread of the block gets the result.
-// ---------------------------------------------------------------------------
 __device__ __forceinline__ float BlockReduceMax(float v, float* red) {
     const int lane = threadIdx.x & 31;
     const int warp = threadIdx.x >> 5;
@@ -36,7 +31,7 @@ __device__ __forceinline__ float BlockReduceMax(float v, float* red) {
     v = (lane < (blockDim.x >> 5)) ? red[lane] : -INFINITY;
 #pragma unroll
     for (int o = 16; o > 0; o >>= 1) v = fmaxf(v, __shfl_xor_sync(FULL_MASK, v, o));
-    __syncthreads();  // red[] may be reused right after
+    __syncthreads();
     return v;
 }
 
@@ -54,11 +49,6 @@ __device__ __forceinline__ float BlockReduceSum(float v, float* red) {
     return v;
 }
 
-// ---------------------------------------------------------------------------
-// Main kernel: one block per row, the whole row is kept in registers
-// (ITEMS float4 vectors per thread), so the row is read from global memory
-// exactly once and written exactly once. In-place.
-// ---------------------------------------------------------------------------
 template <int ITEMS>
 __global__ void __launch_bounds__(1024) SoftmaxRegKernel(float4* __restrict__ data, int vec_per_row) {
     __shared__ float red[32];
@@ -106,9 +96,6 @@ __global__ void __launch_bounds__(1024) SoftmaxRegKernel(float4* __restrict__ da
     }
 }
 
-// ---------------------------------------------------------------------------
-// Fallback kernel for rows that are not a multiple of 4 or are very long.
-// ---------------------------------------------------------------------------
 __global__ void __launch_bounds__(1024) SoftmaxGenericKernel(float* __restrict__ data, int row_size) {
     __shared__ float red[32];
     float* row = data + static_cast<size_t>(blockIdx.x) * row_size;
@@ -131,7 +118,7 @@ namespace {
 
 struct DeviceCache {
     float* ptr = nullptr;
-    size_t capacity = 0;  // in elements
+    size_t capacity = 0;
     cudaStream_t stream = nullptr;
 };
 
@@ -157,7 +144,6 @@ void LaunchReg(float* d_ptr, int rows, int vec_per_row, int threads, cudaStream_
         reinterpret_cast<float4*>(d_ptr), vec_per_row);
 }
 
-// Softmax over `rows` consecutive rows stored at d_ptr (in place).
 void LaunchSoftmax(float* d_ptr, int rows, int row_size, cudaStream_t s) {
     if (row_size % 4 == 0) {
         const int vec = row_size / 4;
@@ -188,11 +174,8 @@ std::vector<float> SoftmaxCUDA(const std::vector<float>& input, int row_count) {
     float* d_buf = cache.ptr;
     cudaStream_t stream = cache.stream;
 
-    // Host result allocation (zero-fill of hundreds of MB) is done in a helper
-    // thread while the GPU uploads and processes the data.
     std::thread allocator([&output, n]() { output.resize(n); });
 
-    // Work is split by whole rows into chunks of about 8M floats.
     const size_t kChunkElems = size_t(1) << 23;
     const int rows_per_chunk =
         static_cast<int>(std::max<size_t>(1, kChunkElems / static_cast<size_t>(row_size)));
