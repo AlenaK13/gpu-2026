@@ -467,6 +467,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE1|kondrashova_victoria|0.2416|10|
 |3823B1PE1|nalitov_denis|0.2429|18|
 |3823B1PE4|kamaletdinov_ramzan|0.2430|17|
+|3823B1PE4|solonin_vladislav|0.2432|22|
 |3823B1PE2|ovchinnikov_matvey|0.2446|11|
 |3823B1PE4|vdovin_artem|0.2446|15|
 |3823B1PE3|marin_lev|0.2457|4|
@@ -574,6 +575,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1FI2|rozenberg_alexey|0.2537|1|
 |3823B1PE3|pankov_andrey|0.2542|16|
 |3823B1PE4|safronov_maksim|0.2545|9|
+|3823B1PE4|solonin_vladislav|0.2550|22|
 |3823B1PE3|korolev_kuzma|0.2556|10|
 |3823B1FI2|sannikov_ivan|0.2562|3|
 |3823B1PE4|zaharov_gleb|0.2575|1|
@@ -686,6 +688,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE3|smetanin_dmitriy|0.1870|13|
 |3823B1PE4|imanov_sabutay|0.1872|15|
 |3823B1PE4|terekhov_dmitriy|0.1875|9|
+|3823B1PE4|solonin_vladislav|0.1877|22|
 |3823B1PE4|romanov_michail|0.1879|8|
 |3823B1PE4|urin_oleg|0.1886|2|
 |3823B1PE4|zaharov_gleb|0.1887|3|
@@ -781,6 +784,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE1|kondrashova_victoria|0.1542|10|
 |3823B1PE4|nazyrov_anvar|0.1555|19|
 |3823B1PE4|trofimov_nikita|0.1559|10|
+|3823B1PE4|solonin_vladislav|0.1564|22|
 |3823B1PE4|sinev_timur|0.1588|14|
 |3823B1FI1|kosolapov_vitaliy|0.1595|4|
 |3823B1FI2|sannikov_ivan|0.1650|2|
@@ -866,6 +870,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE3|peterson_roman|0.0561|17|
 |3823B1PE4|trofimov_nikita|0.0562|14|
 |3823B1PE2|klimenko_vladislav|0.0563|1|
+|3823B1PE4|solonin_vladislav|0.0563|21|
 |3823B1PE1|kondrashova_victoria|0.0567|8|
 |3823B1PE2|shakirova_esenia|0.0569|17|
 |3823B1PE4|sinev_timur|0.0572|12|
@@ -935,6 +940,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE4|krasavin_artem|0.2588|20|
 |3823B1PE2|shakirova_esenia|0.2591|17|
 |3823B1PE1|zhurin_ivan|0.2596|14|
+|3823B1PE4|solonin_vladislav|0.2613|22|
 |3823B1PE4|imanov_sabutay|0.2616|13|
 |3823B1FI2|chyokotov_alexey|0.2635|4|
 |3823B1PE4|muhammadkhon_isram|0.2637|11|
@@ -996,6 +1002,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE4|karpich_ivan|0.1490|5|
 |3823B1PE1|chernov_timur|0.1500|10|
 |3823B1PE1|sabirov_saveliy|0.1500|17|
+|3823B1PE4|solonin_vladislav|0.1500|21|
 |3823B1PE1|redkina_alina|0.1510|1|
 |3823B1PE2|alekseev_artemi|0.1510|15|
 |3823B1PE3|rastvorov_kirill|0.1510|5|
@@ -1121,6 +1128,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE4|baranov_andrey|0.2979|9|
 |**REF**|**REF**|**0.3289**|**-**|
 |3823B1PE3|smetanin_dmitriy|0.4101|10|
+|3823B1PE4|solonin_vladislav|0.4316|20|
 |3823B1PE1|kondrashova_victoria|0.4422|6|
 |3823B1PE2|tsyplakov_kirill|0.4435|11|
 |3823B1PE3|paramonov_leonid|0.4445|9|
@@ -1240,32 +1248,33 @@ Passed: 16
 ## 3823B1PE4
 |Group|Name|Passed|Score|
 |-----|----|------|-----|
-|3823B1PE4|artyushkina_yulia|1/8|31|
-|3823B1PE4|baranov_andrey|**8/8**|**336**|
+|3823B1PE4|artyushkina_yulia|1/8|30|
+|3823B1PE4|baranov_andrey|**8/8**|**331**|
 |3823B1PE4|dilshodov_adkham|**8/8**|**494**|
-|3823B1PE4|imanov_sabutay|**8/8**|**342**|
-|3823B1PE4|kamaletdinov_ramzan|**8/8**|**311**|
+|3823B1PE4|imanov_sabutay|**8/8**|**339**|
+|3823B1PE4|kamaletdinov_ramzan|**8/8**|**310**|
 |3823B1PE4|karpich_ivan|**8/8**|**438**|
-|3823B1PE4|kaur_alexander|5/8|158|
-|3823B1PE4|klimovich_viktor|**8/8**|**270**|
-|3823B1PE4|krasavin_artem|**8/8**|**304**|
-|3823B1PE4|muhammadkhon_isram|**8/8**|**376**|
-|3823B1PE4|nazyrov_anvar|**8/8**|**288**|
-|3823B1PE4|peryashkin_vasily|**8/8**|**452**|
+|3823B1PE4|kaur_alexander|5/8|154|
+|3823B1PE4|klimovich_viktor|**8/8**|**266**|
+|3823B1PE4|krasavin_artem|**8/8**|**302**|
+|3823B1PE4|muhammadkhon_isram|**8/8**|**374**|
+|3823B1PE4|nazyrov_anvar|**8/8**|**287**|
+|3823B1PE4|peryashkin_vasily|**8/8**|**451**|
 |3823B1PE4|remizov_kirill|**8/8**|**449**|
-|3823B1PE4|romanov_michail|**8/8**|**388**|
-|3823B1PE4|safronov_maksim|**8/8**|**360**|
-|3823B1PE4|sinev_timur|**8/8**|**300**|
-|3823B1PE4|terekhov_dmitriy|**8/8**|**367**|
-|3823B1PE4|trofimov_nikita|**8/8**|**308**|
-|3823B1PE4|tsarkov_klim|**8/8**|**363**|
-|3823B1PE4|urin_oleg|**8/8**|**343**|
-|3823B1PE4|vdovin_artem|**8/8**|**312**|
-|3823B1PE4|zaharov_gleb|6/8|304|
+|3823B1PE4|romanov_michail|**8/8**|**385**|
+|3823B1PE4|safronov_maksim|**8/8**|**358**|
+|3823B1PE4|sinev_timur|**8/8**|**293**|
+|3823B1PE4|solonin_vladislav|**8/8**|**242**|
+|3823B1PE4|terekhov_dmitriy|**8/8**|**365**|
+|3823B1PE4|trofimov_nikita|**8/8**|**304**|
+|3823B1PE4|tsarkov_klim|**8/8**|**358**|
+|3823B1PE4|urin_oleg|**8/8**|**338**|
+|3823B1PE4|vdovin_artem|**8/8**|**310**|
+|3823B1PE4|zaharov_gleb|6/8|300|
 
-Passed: 19
+Passed: 20
 
-**Total Passed: 75**
+**Total Passed: 76**
 
 ---
 *Maximum Score: 512 (64 per task)*
