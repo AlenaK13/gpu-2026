@@ -15,12 +15,18 @@
 namespace {
 
 const char* KERNEL_SRC = R"CLC(
-__kernel void gelu_vector(__global float4* __restrict data, const int n4) {
-    int gid = get_global_id(0);
-    if (gid < n4) {
-        float4 x = data[gid];
-        float4 exp_arg = -x * (1.5957691216f + 0.0713548163f * x * x);
-        data[gid] = x / (1.0f + native_exp(exp_arg));
+__kernel void gelu_vector(__global float4* __restrict data, const uint n4) {
+    const uint idx = get_global_id(0);
+    if (idx < n4) {
+        float4 x = data[idx];
+        // 2 * sqrt(2 / pi) * (x + 0.044715 * x^3)
+        float4 a = (float4)(1.5957691216f) * x * fma(x * x, (float4)(0.044715f), (float4)(1.0f));
+        
+        // 1.4426950409f = log2(e)
+        float4 exp_val = native_exp2(-fabs(a) * 1.4426950409f);
+        float4 recip = (float4)(1.0f) / ((float4)(1.0f) + exp_val);
+        
+        data[idx] = x * select(exp_val * recip, recip, a >= 0.0f);
     }
 }
 )CLC";
@@ -58,7 +64,7 @@ struct OpenCLContext {
         queue = clCreateCommandQueue(context, device, 0, &err);
 
         program = clCreateProgramWithSource(context, 1, &KERNEL_SRC, nullptr, &err);
-        clBuildProgram(program, 1, &device, "-cl-fast-relaxed-math -cl-mad-enable", nullptr, nullptr);
+        clBuildProgram(program, 1, &device, "-cl-std=CL1.2", nullptr, nullptr);
 
         kernel = clCreateKernel(program, "gelu_vector", &err);
 
@@ -100,8 +106,10 @@ OpenCLContext* GetContext(int platform) {
 }
 
 inline float GeluScalarCpu(float x) {
-    float arg = -x * (1.5957691216f + 0.0713548163f * x * x);
-    return x / (1.0f + std::exp(arg));
+    float a = 1.5957691216f * x * (1.0f + 0.044715f * x * x);
+    float exp_val = std::exp(-std::fabs(a));
+    float recip = 1.0f / (1.0f + exp_val);
+    return x * (a >= 0.0f ? recip : exp_val * recip);
 }
 
 } // namespace
@@ -126,9 +134,9 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 
         clEnqueueWriteBuffer(ctx->queue, ctx->buffer, CL_FALSE, 0, bytes, input.data(), 0, nullptr, nullptr);
 
-        int n4_int = static_cast<int>(n4);
+        cl_uint n4_arg = static_cast<cl_uint>(n4);
         clSetKernelArg(ctx->kernel, 0, sizeof(cl_mem), &ctx->buffer);
-        clSetKernelArg(ctx->kernel, 1, sizeof(int), &n4_int);
+        clSetKernelArg(ctx->kernel, 1, sizeof(cl_uint), &n4_arg);
 
         const size_t global = ((n4 + ctx->local_work_size - 1) / ctx->local_work_size) * ctx->local_work_size;
         clEnqueueNDRangeKernel(ctx->queue, ctx->kernel, 1, nullptr, &global, &ctx->local_work_size, 0, nullptr, nullptr);
