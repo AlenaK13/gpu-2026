@@ -886,6 +886,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE2|akhmetov_daniil|0.1990|8|
 |3823B1FI1|krykov_egor|0.2009|3|
 |3823B1PE3|rastvorov_kirill|0.2011|5|
+|3823B1PE2|yakimov_ilya|0.2037|18|
 |3823B1FI1|zenin_anton|0.2073|2|
 |3823B1PE2|zyuzin_nikita|0.2090|7|
 |3823B1PE1|melnik_ivan|0.2090|15|
@@ -1191,24 +1192,24 @@ Passed: 17
 |Group|Name|Passed|Score|
 |-----|----|------|-----|
 |3823B1PE2|akhmetov_daniil|**8/8**|**421**|
-|3823B1PE2|alekseev_artemi|**8/8**|**300**|
-|3823B1PE2|klimenko_vladislav|**8/8**|**410**|
-|3823B1PE2|kolotukhin_alexander|**8/8**|**408**|
-|3823B1PE2|kotelnikova_anastasia|**8/8**|**396**|
-|3823B1PE2|olesnitskiy_vladimir|**8/8**|**363**|
+|3823B1PE2|alekseev_artemi|**8/8**|**299**|
+|3823B1PE2|klimenko_vladislav|**8/8**|**409**|
+|3823B1PE2|kolotukhin_alexander|**8/8**|**407**|
+|3823B1PE2|kotelnikova_anastasia|**8/8**|**395**|
+|3823B1PE2|olesnitskiy_vladimir|**8/8**|**362**|
 |3823B1PE2|ovchinnikov_matvey|**8/8**|**403**|
-|3823B1PE2|posternak_alexey|**8/8**|**382**|
-|3823B1PE2|romanov_rodion|**8/8**|**301**|
-|3823B1PE2|shakirova_esenia|**8/8**|**315**|
-|3823B1PE2|sinev_artem|**8/8**|**400**|
-|3823B1PE2|tsyplakov_kirill|7/8|303|
-|3823B1PE2|vasiliev_mikhail|**8/8**|**443**|
-|3823B1PE2|viderman_aleksandra|**8/8**|**454**|
-|3823B1PE2|yakimov_ilya|5/8|179|
+|3823B1PE2|posternak_alexey|**8/8**|**381**|
+|3823B1PE2|romanov_rodion|**8/8**|**300**|
+|3823B1PE2|shakirova_esenia|**8/8**|**314**|
+|3823B1PE2|sinev_artem|**8/8**|**399**|
+|3823B1PE2|tsyplakov_kirill|7/8|302|
+|3823B1PE2|vasiliev_mikhail|**8/8**|**442**|
+|3823B1PE2|viderman_aleksandra|**8/8**|**453**|
+|3823B1PE2|yakimov_ilya|6/8|224|
 |3823B1PE2|yushkova_polina|4/8|155|
-|3823B1PE2|zorin_danila_artemovich|**8/8**|**383**|
-|3823B1PE2|zyazeva_svetlana|**8/8**|**336**|
-|3823B1PE2|zyuzin_nikita|**8/8**|**406**|
+|3823B1PE2|zorin_danila_artemovich|**8/8**|**382**|
+|3823B1PE2|zyazeva_svetlana|**8/8**|**335**|
+|3823B1PE2|zyuzin_nikita|**8/8**|**405**|
 
 Passed: 16
 
