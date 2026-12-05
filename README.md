@@ -786,6 +786,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE4|trofimov_nikita|0.1559|10|
 |3823B1PE4|solonin_vladislav|0.1564|22|
 |3823B1PE4|sinev_timur|0.1588|14|
+|3823B1PE1|shkryleva_svetlana|0.1593|18|
 |3823B1FI1|kosolapov_vitaliy|0.1595|4|
 |3823B1FI2|sannikov_ivan|0.1650|2|
 |3823B1PE1|rusakova_aleksandra|0.1805|2|
@@ -862,6 +863,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE2|tsyplakov_kirill|0.0511|14|
 |3823B1PE4|vdovin_artem|0.0516|16|
 |3823B1FI3|lifanov_kirill|0.0517|1|
+|3823B1PE1|shkryleva_svetlana|0.0528|18|
 |3823B1PE4|nazyrov_anvar|0.0536|18|
 |3823B1PE1|chernov_timur|0.0538|11|
 |3823B1PE1|tsibareva_ekaterina|0.0539|9|
@@ -1175,11 +1177,11 @@ Passed: 1
 ## 3823B1PE1
 |Group|Name|Passed|Score|
 |-----|----|------|-----|
-|3823B1PE1|chernov_timur|**8/8**|**316**|
+|3823B1PE1|chernov_timur|**8/8**|**314**|
 |3823B1PE1|golovanov_daniil|**8/8**|**359**|
 |3823B1PE1|ivanova_polina|**8/8**|**383**|
-|3823B1PE1|kondrashova_victoria|**8/8**|**348**|
-|3823B1PE1|lazareva_ann|**8/8**|**343**|
+|3823B1PE1|kondrashova_victoria|**8/8**|**347**|
+|3823B1PE1|lazareva_ann|**8/8**|**342**|
 |3823B1PE1|makoveeva_sofia|3/8|149|
 |3823B1PE1|melnik_ivan|**8/8**|**376**|
 |3823B1PE1|morozov_nikita|1/8|47|
@@ -1188,12 +1190,12 @@ Passed: 1
 |3823B1PE1|perepelkin_iaroslav|**8/8**|**447**|
 |3823B1PE1|popova_elizaveta|**8/8**|**316**|
 |3823B1PE1|redkina_alina|**8/8**|**448**|
-|3823B1PE1|rusakova_aleksandra|**8/8**|**447**|
+|3823B1PE1|rusakova_aleksandra|**8/8**|**446**|
 |3823B1PE1|sabirov_saveliy|**8/8**|**365**|
 |3823B1PE1|shilin_nikita|**8/8**|**427**|
-|3823B1PE1|shkryleva_svetlana|3/8|106|
+|3823B1PE1|shkryleva_svetlana|5/8|172|
 |3823B1PE1|tabalaev_anton|**8/8**|**383**|
-|3823B1PE1|tsibareva_ekaterina|**8/8**|**354**|
+|3823B1PE1|tsibareva_ekaterina|**8/8**|**353**|
 |3823B1PE1|zhurin_ivan|**8/8**|**348**|
 
 Passed: 17
