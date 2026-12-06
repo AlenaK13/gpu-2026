@@ -840,8 +840,8 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE4|muhammadkhon_isram|0.0377|11|
 |3823B1FI1|krykov_egor|0.0382|3|
 |3823B1PE2|zyuzin_nikita|0.0386|7|
-|3823B1PE3|borunov_vladislav|0.0387|11|
 |3823B1FI1|shvetsova_kseniya|0.0387|5|
+|3823B1PE3|borunov_vladislav|0.0387|11|
 |3823B1PE1|ivanova_polina|0.0399|7|
 |3823B1PE2|kolotukhin_alexander|0.0408|10|
 |3823B1PE4|krasavin_artem|0.0408|19|
@@ -1076,6 +1076,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE4|muhammadkhon_isram|0.2042|10|
 |3823B1FI1|krykov_egor|0.2045|3|
 |3823B1FI1|zenin_anton|0.2050|1|
+|3823B1PE2|yakimov_ilya|0.2063|18|
 |3823B1PE3|rastvorov_kirill|0.2091|5|
 |3823B1PE4|karpich_ivan|0.2102|5|
 |3823B1FI2|sannikov_ivan|0.2337|2|
@@ -1207,26 +1208,26 @@ Passed: 17
 |Group|Name|Passed|Score|
 |-----|----|------|-----|
 |3823B1PE2|akhmetov_daniil|**8/8**|**420**|
-|3823B1PE2|alekseev_artemi|**8/8**|**298**|
-|3823B1PE2|klimenko_vladislav|**8/8**|**408**|
-|3823B1PE2|kolotukhin_alexander|**8/8**|**407**|
-|3823B1PE2|kotelnikova_anastasia|**8/8**|**394**|
-|3823B1PE2|olesnitskiy_vladimir|**8/8**|**361**|
+|3823B1PE2|alekseev_artemi|**8/8**|**297**|
+|3823B1PE2|klimenko_vladislav|**8/8**|**407**|
+|3823B1PE2|kolotukhin_alexander|**8/8**|**406**|
+|3823B1PE2|kotelnikova_anastasia|**8/8**|**393**|
+|3823B1PE2|olesnitskiy_vladimir|**8/8**|**360**|
 |3823B1PE2|ovchinnikov_matvey|**8/8**|**403**|
-|3823B1PE2|posternak_alexey|**8/8**|**381**|
-|3823B1PE2|romanov_rodion|**8/8**|**299**|
-|3823B1PE2|shakirova_esenia|**8/8**|**313**|
-|3823B1PE2|sinev_artem|**8/8**|**398**|
-|3823B1PE2|tsyplakov_kirill|7/8|302|
-|3823B1PE2|vasiliev_mikhail|**8/8**|**442**|
+|3823B1PE2|posternak_alexey|**8/8**|**380**|
+|3823B1PE2|romanov_rodion|**8/8**|**298**|
+|3823B1PE2|shakirova_esenia|**8/8**|**312**|
+|3823B1PE2|sinev_artem|**8/8**|**397**|
+|3823B1PE2|tsyplakov_kirill|7/8|301|
+|3823B1PE2|vasiliev_mikhail|**8/8**|**441**|
 |3823B1PE2|viderman_aleksandra|**8/8**|**452**|
-|3823B1PE2|yakimov_ilya|7/8|267|
+|3823B1PE2|yakimov_ilya|**8/8**|**310**|
 |3823B1PE2|yushkova_polina|4/8|155|
-|3823B1PE2|zorin_danila_artemovich|**8/8**|**381**|
-|3823B1PE2|zyazeva_svetlana|**8/8**|**335**|
+|3823B1PE2|zorin_danila_artemovich|**8/8**|**380**|
+|3823B1PE2|zyazeva_svetlana|**8/8**|**334**|
 |3823B1PE2|zyuzin_nikita|**8/8**|**404**|
 
-Passed: 16
+Passed: 17
 
 ## 3823B1PE3
 |Group|Name|Passed|Score|
@@ -1280,7 +1281,7 @@ Passed: 16
 
 Passed: 20
 
-**Total Passed: 76**
+**Total Passed: 77**
 
 ---
 *Maximum Score: 512 (64 per task)*
