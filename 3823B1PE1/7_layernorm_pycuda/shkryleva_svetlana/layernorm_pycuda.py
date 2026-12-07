@@ -29,16 +29,20 @@ __device__ __forceinline__ float blockReduceSum(float value) {
 
     __syncthreads();
 
-    float result = 0.0f;
-
     if (warp_id == 0) {
         int num_warps = (blockDim.x + WARP_SIZE - 1) / WARP_SIZE;
 
-        result = (lane < num_warps) ? shared[lane] : 0.0f;
-        result = warpReduceSum(result);
+        value = (lane < num_warps) ? shared[lane] : 0.0f;
+        value = warpReduceSum(value);
+
+        if (lane == 0) {
+            shared[0] = value;
+        }
     }
 
-    return result;
+    __syncthreads();
+
+    return shared[0];
 }
 
 __device__ __forceinline__ float reduceSum(float value) {
