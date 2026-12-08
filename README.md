@@ -866,6 +866,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE3|samoylenko_ilya|0.0434|14|
 |3823B1PE3|pankov_andrey|0.0443|16|
 |3823B1PE2|zorin_danila_artemovich|0.0498|2|
+|3823B1PE2|yushkova_polina|0.0499|19|
 |3823B1PE3|balchunayte_zlata|0.0501|7|
 |3823B1PE1|shilin_nikita|0.0503|6|
 |3823B1PE2|romanov_rodion|0.0503|12|
@@ -957,6 +958,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE4|krasavin_artem|0.2588|20|
 |3823B1PE2|shakirova_esenia|0.2591|17|
 |3823B1PE1|zhurin_ivan|0.2596|14|
+|3823B1PE2|yushkova_polina|0.2600|19|
 |3823B1PE4|solonin_vladislav|0.2613|22|
 |3823B1PE4|imanov_sabutay|0.2616|13|
 |3823B1PE3|dorogin_vadim|0.2629|18|
@@ -1227,22 +1229,22 @@ Passed: 17
 |-----|----|------|-----|
 |3823B1PE2|akhmetov_daniil|**8/8**|**420**|
 |3823B1PE2|alekseev_artemi|**8/8**|**297**|
-|3823B1PE2|klimenko_vladislav|**8/8**|**407**|
+|3823B1PE2|klimenko_vladislav|**8/8**|**405**|
 |3823B1PE2|kolotukhin_alexander|**8/8**|**406**|
-|3823B1PE2|kotelnikova_anastasia|**8/8**|**393**|
-|3823B1PE2|olesnitskiy_vladimir|**8/8**|**360**|
+|3823B1PE2|kotelnikova_anastasia|**8/8**|**391**|
+|3823B1PE2|olesnitskiy_vladimir|**8/8**|**359**|
 |3823B1PE2|ovchinnikov_matvey|**8/8**|**403**|
 |3823B1PE2|posternak_alexey|**8/8**|**380**|
-|3823B1PE2|romanov_rodion|**8/8**|**298**|
-|3823B1PE2|shakirova_esenia|**8/8**|**312**|
-|3823B1PE2|sinev_artem|**8/8**|**397**|
-|3823B1PE2|tsyplakov_kirill|7/8|301|
+|3823B1PE2|romanov_rodion|**8/8**|**296**|
+|3823B1PE2|shakirova_esenia|**8/8**|**311**|
+|3823B1PE2|sinev_artem|**8/8**|**396**|
+|3823B1PE2|tsyplakov_kirill|7/8|300|
 |3823B1PE2|vasiliev_mikhail|**8/8**|**441**|
 |3823B1PE2|viderman_aleksandra|**8/8**|**452**|
 |3823B1PE2|yakimov_ilya|**8/8**|**310**|
-|3823B1PE2|yushkova_polina|4/8|155|
-|3823B1PE2|zorin_danila_artemovich|**8/8**|**380**|
-|3823B1PE2|zyazeva_svetlana|**8/8**|**334**|
+|3823B1PE2|yushkova_polina|6/8|223|
+|3823B1PE2|zorin_danila_artemovich|**8/8**|**379**|
+|3823B1PE2|zyazeva_svetlana|**8/8**|**333**|
 |3823B1PE2|zyuzin_nikita|**8/8**|**404**|
 
 Passed: 17
