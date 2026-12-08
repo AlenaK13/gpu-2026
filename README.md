@@ -665,6 +665,7 @@ std::vector<float> GeluOCL(const std::vector<float>& input, int platform) {
 |3823B1PE3|bortsova_angelina|0.0972|3|
 |3823B1PE1|lazareva_ann|0.1024|12|
 |3823B1PE3|shkenev_ilya|0.1084|11|
+|3823B1FI2|kruglova_alena|0.1096|6|
 |3823B1PE4|trofimov_nikita|0.1098|11|
 |3823B1PE2|olesnitskiy_vladimir|0.1111|11|
 |3823B1PE2|klimenko_vladislav|0.1138|1|
@@ -1177,8 +1178,8 @@ Passed: 3
 |Group|Name|Passed|Score|
 |-----|----|------|-----|
 |3823B1FI2|ashihmin_daniil|**8/8**|**488**|
-|3823B1FI2|chyokotov_alexey|7/8|417|
-|3823B1FI2|kruglova_alena|2/8|112|
+|3823B1FI2|chyokotov_alexey|7/8|416|
+|3823B1FI2|kruglova_alena|3/8|167|
 |3823B1FI2|rozenberg_alexey|**8/8**|**490**|
 |3823B1FI2|sannikov_ivan|**8/8**|**481**|
 |3823B1FI2|volkov_aleksei|3/8|182|
