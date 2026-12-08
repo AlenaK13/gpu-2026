@@ -3,9 +3,9 @@ Traceback (most recent call last):
     main()
   File "/home/crazyproger/sandbox/./main.py", line 95, in main
     result_flat = layernorm_pycuda(input_data, gamma, beta, row_size)
-  File "/home/crazyproger/sandbox/layernorm_pycuda.py", line 237, in layernorm_pycuda
+  File "/home/crazyproger/sandbox/layernorm_pycuda.py", line 241, in layernorm_pycuda
     shared_kernel, large_kernel = _get_kernels()
-  File "/home/crazyproger/sandbox/layernorm_pycuda.py", line 179, in _get_kernels
+  File "/home/crazyproger/sandbox/layernorm_pycuda.py", line 183, in _get_kernels
     _shared_kernel = _module.get_function(
   File "/home/crazyproger/.local/lib/python3.10/site-packages/pycuda/compiler.py", line 323, in get_function
     return self.module.get_function(name)
